@@ -3,7 +3,7 @@
 A festive, single-page holiday shopping web application built with vanilla HTML, CSS, and JavaScript, integrated with Firebase and EmailJS.
 
 ## 🌐 Live Demo
-**[Visit Santa's Catalogue](https://santas-catalogue.onrender.com)**
+**[Visit Santa's Catalogue](https://santas-catalogue.onrender.com/)**
 
 ## ✨ Features
 - **Catalogue & Quick View:** Browse seasonal products with category filtering and detailed quick-view modals.
